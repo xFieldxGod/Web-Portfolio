@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    cursor: none;
+  }
+  body {
+    @apply bg-slate-50 text-slate-800 dark:bg-dark dark:text-slate-300 transition-colors duration-300;
+    cursor: none;
+  }
+  a, button, [role="button"], input, textarea, select, label {
+    cursor: none;
+  }
+}
+
+@layer utilities {
+  .section-title {
+    @apply text-3xl font-bold text-slate-900 dark:text-white mb-2 transition-colors duration-300;
+  }
+  .section-subtitle {
+    @apply text-slate-600 dark:text-slate-400 mb-12 transition-colors duration-300;
+  }
+}

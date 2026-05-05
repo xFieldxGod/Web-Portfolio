@@ -1,0 +1,95 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "name": "Tinnapob Paelsanom",
+    "title": "Computer Science Student",
+    "subtitle": "Third-year CS student at Rangsit University passionate about full-stack development and automation.",
+    "cta_projects": "View Projects",
+    "cta_cv": "Download CV"
+  },
+  "about": {
+    "section_title": "About Me",
+    "bio": "A third-year Computer Science student at Rangsit University with a foundation in programming and software development. Skilled in analytical thinking, problem-solving, and teamwork. Committed to applying academic knowledge in a real-world environment through an internship, with the goal of building a strong foundation for a career in the tech industry.",
+    "education_title": "Education",
+    "edu_highschool_name": "Nawaminthrachinuthit Suankularbwittayalai Samutprakarn School",
+    "edu_highschool_program": "Chinese Language Program",
+    "edu_highschool_years": "2020 – 2023",
+    "edu_highschool_gpa": "GPAX: 3.78",
+    "edu_university_name": "Rangsit University",
+    "edu_university_program": "Bachelor of Science in Computer Science",
+    "edu_university_years": "2023 – Present",
+    "edu_university_gpa": "GPA: 3.12"
+  },
+  "skills": {
+    "section_title": "Technical Skills",
+    "languages": "Languages",
+    "frameworks": "Frameworks & Libraries",
+    "databases": "Databases & Backend",
+    "tools": "Tools & Environment"
+  },
+  "projects": {
+    "section_title": "Projects",
+    "smartDorm": {
+      "title": "Smart Dorm Management System",
+      "description": "A full-stack dormitory management web app for tenants and admins, featuring authentication, room management, billing, payment proof upload, maintenance requests, and announcements.",
+      "details": "This project centralizes day-to-day dormitory operations in a single system. It separates tenant and admin roles clearly, while making billing, payment verification, and maintenance workflows easier to track.",
+      "highlights": [
+        "Role-based authentication and permission control",
+        "Modules for rooms, billing, and payment proof management",
+        "Maintenance request and announcement workflow with status tracking"
+      ]
+    },
+    "detectPlate": {
+      "title": "Thai License Plate Recognition",
+      "description": "A real-time ALPR prototype using YOLOv8 and EasyOCR to detect Thai license plates from webcam input, validate readings to reduce false positives, and log results to CSV.",
+      "details": "This project focuses on real-time vision processing for Thai plate detection. It combines object detection and OCR, then applies validation logic before saving results for later analysis.",
+      "highlights": [
+        "License plate detection from webcam frames using YOLOv8",
+        "Text extraction with EasyOCR and validation to reduce false positives",
+        "Structured CSV logging for downstream analysis and reporting"
+      ]
+    },
+    "autoGrader": {
+      "title": "Automated Assignment Grader & Notifier",
+      "description": "A Python automation pipeline that reads scores from Excel or Google Sheets, calculates grades, generates Thai-language PDF score reports, and sends individualized email notifications with attachments.",
+      "details": "This automation reduces repetitive instructor tasks by running an end-to-end grading pipeline: ingest score sheets, calculate grades, generate personalized reports, and send results by email.",
+      "highlights": [
+        "Supports data input from both Excel files and Google Sheets",
+        "Applies grading rules and generates Thai-language PDF reports",
+        "Sends individualized emails with attached report files automatically"
+      ]
+    },
+    "queueBad": {
+      "title": "Queue Management System",
+      "description": "An offline-first queue management web app using Vanilla JavaScript. Supports queue creation, removal, prioritization, drag-and-drop reordering, QR code generation, and optional Supabase sync.",
+      "details": "This app is built for badminton queue operations in real venues where internet can be unstable. It prioritizes offline usage and syncs data when connectivity is available.",
+      "highlights": [
+        "Fast queue creation and drag-and-drop ordering for on-site operators",
+        "Offline-first data flow with optional Supabase synchronization",
+        "QR code generation for quick queue access and status checks"
+      ]
+    },
+    "view_detail": "View Detail",
+    "close_detail": "Close Detail",
+    "highlights": "Project Highlights",
+    "tech_stack": "Tech Stack",
+    "github_link": "GitHub",
+    "live_link": "Live Demo"
+  },
+  "contact": {
+    "section_title": "Get In Touch",
+    "subtitle": "I'm currently looking for internship opportunities. Feel free to reach out!",
+    "email_label": "Email",
+    "github_label": "GitHub",
+    "phone_label": "Phone"
+  },
+  "footer": {
+    "built_with": "Built with React + TypeScript + Tailwind CSS",
+    "copyright": "© {{year}} Tinnapob Paelsanom"
+  }
+}
