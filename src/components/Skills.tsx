@@ -5,9 +5,10 @@ import type { IconType } from "react-icons";
 import {
   SiPython, SiJavascript, SiTypescript,
   SiCplusplus, SiHtml5,
-  SiReact, SiNextdotjs, SiNodedotjs, SiExpress, SiFlutter, SiFirebase,
-  SiPostgresql, SiMysql, SiMongodb, SiDocker, SiJupyter,
-  SiGit, SiGithub, SiArduino, SiPostman, SiFigma,
+  SiReact, SiNextdotjs, SiVite, SiTailwindcss, SiFramer, SiI18Next,
+  SiNodedotjs, SiExpress, SiFlutter, SiFirebase,
+  SiPostgresql, SiMysql, SiMongodb, SiDocker, SiVercel, SiJupyter,
+  SiGit, SiGithub, SiArduino, SiPostman, SiFigma, SiEslint,
 } from "react-icons/si";
 import { FaJava, FaDatabase } from "react-icons/fa";
 import { TbLetterC } from "react-icons/tb";
@@ -24,6 +25,10 @@ const SKILL_ICONS: Record<string, { Icon: IconType; color: string }> = {
   "HTML/CSS":       { Icon: SiHtml5,            color: "#E34F26" },
   React:            { Icon: SiReact,            color: "#61DAFB" },
   "Next.js":        { Icon: SiNextdotjs,        color: "#FFFFFF" },
+  Vite:             { Icon: SiVite,             color: "#646CFF" },
+  "Tailwind CSS":   { Icon: SiTailwindcss,      color: "#06B6D4" },
+  "Framer Motion":  { Icon: SiFramer,           color: "#FFFFFF" },
+  i18next:          { Icon: SiI18Next,          color: "#26A69A" },
   "Node.js":        { Icon: SiNodedotjs,        color: "#339933" },
   Express:          { Icon: SiExpress,          color: "#FFFFFF" },
   Flutter:          { Icon: SiFlutter,          color: "#02569B" },
@@ -32,6 +37,7 @@ const SKILL_ICONS: Record<string, { Icon: IconType; color: string }> = {
   MySQL:            { Icon: SiMysql,            color: "#4479A1" },
   MongoDB:          { Icon: SiMongodb,          color: "#47A248" },
   Docker:           { Icon: SiDocker,           color: "#2496ED" },
+  Vercel:           { Icon: SiVercel,           color: "#FFFFFF" },
   "Jupyter Notebook": { Icon: SiJupyter,        color: "#F37626" },
   Git:              { Icon: SiGit,              color: "#F05032" },
   GitHub:           { Icon: SiGithub,           color: "#FFFFFF" },
@@ -39,6 +45,7 @@ const SKILL_ICONS: Record<string, { Icon: IconType; color: string }> = {
   Arduino:          { Icon: SiArduino,          color: "#00979D" },
   Postman:          { Icon: SiPostman,          color: "#FF6C37" },
   Figma:            { Icon: SiFigma,            color: "#F24E1E" },
+  ESLint:           { Icon: SiEslint,           color: "#4B32C3" },
 };
 
 export default function Skills() {

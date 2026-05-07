@@ -28,8 +28,9 @@
   "skills": {
     "section_title": "ทักษะด้านเทคนิค",
     "languages": "ภาษาโปรแกรม",
-    "frameworks": "Frameworks & Libraries",
-    "databases": "ฐานข้อมูลและ Backend",
+    "frontend": "Frontend",
+    "backend": "Backend และ Mobile",
+    "devops": "ฐานข้อมูลและ DevOps",
     "tools": "เครื่องมือและสภาพแวดล้อม"
   },
   "projects": {

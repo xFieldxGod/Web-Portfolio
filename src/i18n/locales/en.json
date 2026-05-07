@@ -28,8 +28,9 @@
   "skills": {
     "section_title": "Technical Skills",
     "languages": "Languages",
-    "frameworks": "Frameworks & Libraries",
-    "databases": "Databases & Backend",
+    "frontend": "Frontend",
+    "backend": "Backend & Mobile",
+    "devops": "Database & DevOps",
     "tools": "Tools & Environment"
   },
   "projects": {

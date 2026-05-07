@@ -79,15 +79,19 @@ export const SKILL_GROUPS: SkillGroup[] = [
     items: ["Python", "JavaScript", "TypeScript", "Java", "C", "C++", "SQL", "HTML/CSS"],
   },
   {
-    categoryKey: "skills.frameworks",
-    items: ["React", "Next.js", "Node.js", "Express", "Flutter", "Firebase"],
+    categoryKey: "skills.frontend",
+    items: ["React", "Next.js", "Vite", "Tailwind CSS", "Framer Motion", "i18next"],
   },
   {
-    categoryKey: "skills.databases",
-    items: ["PostgreSQL", "MySQL", "MongoDB", "Docker", "Jupyter Notebook"],
+    categoryKey: "skills.backend",
+    items: ["Node.js", "Express", "Flutter", "Firebase"],
+  },
+  {
+    categoryKey: "skills.devops",
+    items: ["PostgreSQL", "MySQL", "MongoDB", "Docker", "Vercel"],
   },
   {
     categoryKey: "skills.tools",
-    items: ["Git", "GitHub", "VS Code", "Arduino", "Postman", "Figma"],
+    items: ["Git", "GitHub", "VS Code", "Arduino", "Postman", "Figma", "Jupyter Notebook", "ESLint"],
   },
 ];
