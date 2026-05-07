@@ -8,13 +8,13 @@
   "hero": {
     "name": "Tinnapob Paelsanom",
     "title": "Computer Science Student",
-    "subtitle": "Third-year CS student at Rangsit University passionate about full-stack development and automation.",
+    "subtitle": "3rd-year Computer Science student at Rangsit University. Strong foundation in programming, web development, and automation. Ready to contribute and learn in a professional IT environment.",
     "cta_projects": "View Projects",
     "cta_cv": "Download CV"
   },
   "about": {
     "section_title": "About Me",
-    "bio": "A third-year Computer Science student at Rangsit University with a foundation in programming and software development. Skilled in analytical thinking, problem-solving, and teamwork. Committed to applying academic knowledge in a real-world environment through an internship, with the goal of building a strong foundation for a career in the tech industry.",
+    "bio": "A 3rd-year Computer Science student at Rangsit University with a foundation in programming, web development, and automation. Skilled in analytical thinking, problem-solving, and teamwork. Currently seeking an IT internship to apply academic knowledge in a real-world environment and build a strong foundation for a career in tech.",
     "education_title": "Education",
     "edu_highschool_name": "Nawaminthrachinuthit Suankularbwittayalai Samutprakarn School",
     "edu_highschool_program": "Chinese Language Program",

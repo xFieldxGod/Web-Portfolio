@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Read(//c/Program Files \\(x86\\)/Microsoft/Edge/Application/**)",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Bash(\"/c/Program Files \\(x86\\)/Microsoft/Edge/Application/msedge.exe\" --headless --disable-gpu --hide-scrollbars --window-size=1200,630 --screenshot=\"C:\\\\Users\\\\xfiel\\\\Downloads\\\\Web-Portfolio-main\\\\public\\\\og-image.png\" \"file:///C:/Users/xfiel/Downloads/Web-Portfolio-main/public/og-template.html\")",
+      "WebFetch(domain:tinnapob-portfolio.vercel.app)",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "WebFetch(domain:github.com)"
+    ]
+  }
+}
